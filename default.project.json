@@ -1,0 +1,23 @@
+﻿{
+  "name": "restoration-sim",
+  "tree": {
+    "": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "": "src/client"
+        }
+      }
+    }
+  }
+}
